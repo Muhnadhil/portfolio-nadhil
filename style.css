@@ -1,0 +1,282 @@
+/* Reset dasar biar konsisten di semua browser */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variabel warna & font — "kamus" yang dipakai di seluruh file */
+:root {
+    --color-primary: #1B2A4A;
+    --color-accent: #3B82F6;
+    --color-text: #2D2D2D;
+    --color-bg: #FFFFFF;
+    --color-bg-alt: #F8F9FB;
+
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    color: var(--color-primary);
+}
+/* HEADER / NAVBAR */
+header {
+    position: sticky;
+    top: 0;
+    background-color: var(--color-bg);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    z-index: 100;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px 24px;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--color-text);
+    font-weight: 500;
+    font-size: 15px;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: var(--color-accent);
+}
+/* HERO SECTION */
+#hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 24px;
+    background-color: var(--color-bg-alt);
+}
+
+#hero h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+#hero .role {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 18px;
+    color: var(--color-accent);
+    margin-bottom: 20px;
+}
+
+#hero .pitch {
+    max-width: 560px;
+    font-size: 16px;
+    color: var(--color-text);
+    margin-bottom: 32px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--color-primary);
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 14px 32px;
+    border-radius: 8px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn:hover {
+    background-color: var(--color-accent);
+    transform: translateY(-2px);
+}
+/* CONTAINER — reusable buat semua section */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 80px 24px;
+}
+
+/* ABOUT SECTION */
+#about .container {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+#about h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+#about p {
+    font-size: 16px;
+    max-width: 700px;
+    line-height: 1.8;
+}
+
+/* BACKGROUND RITME ANTAR SECTION */
+#about {
+    background-color: var(--color-bg);
+}
+
+#experience {
+    background-color: var(--color-bg-alt);
+}
+
+#projects {
+    background-color: var(--color-bg);
+}
+
+#skills {
+    background-color: var(--color-bg-alt);
+}
+
+#contact {
+    background-color: var(--color-primary);
+}
+
+/* CONTACT — override warna teks karena background gelap */
+#contact h2,
+#contact p {
+    color: white;
+}
+
+#contact .container {
+    text-align: center;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin: 24px 0;
+}
+
+.contact-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 10px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.contact-links a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.copyright {
+    font-size: 13px;
+    opacity: 0.7;
+    margin-top: 16px;
+}
+
+/* PROJECT CARDS */
+#projects .container h2 {
+    margin-bottom: 32px;
+}
+
+.project-card {
+    background-color: var(--color-bg-alt);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.project-card h3 {
+    font-size: 19px;
+    margin-bottom: 4px;
+}
+
+.project-card .meta {
+    font-size: 13px;
+    color: var(--color-accent);
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    font-size: 15px;
+    color: var(--color-text);
+}
+
+/* SKILLS SECTION */
+#skills .container h2 {
+    margin-bottom: 32px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.skill-group h3 {
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.skill-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-list li {
+    background-color: var(--color-bg-alt);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    color: var(--color-primary);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 20px;
+}
+
+.nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 16px 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 10px 16px;
+    }
