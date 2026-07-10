@@ -28,6 +28,7 @@ h1, h2, h3 {
     font-family: var(--font-heading);
     color: var(--color-primary);
 }
+
 /* HEADER / NAVBAR */
 header {
     position: sticky;
@@ -71,6 +72,7 @@ header {
 .nav-links a:hover {
     color: var(--color-accent);
 }
+
 /* HERO SECTION */
 #hero {
     min-height: 90vh;
@@ -81,6 +83,10 @@ header {
     text-align: center;
     padding: 40px 24px;
     background-color: var(--color-bg-alt);
+    background-image: radial-gradient(circle, rgba(27, 42, 74, 0.08) 1px, transparent 1px);
+    background-size: 24px 24px;
+    position: relative;
+    overflow: hidden;
 }
 
 #hero h1 {
@@ -101,22 +107,6 @@ header {
     font-size: 16px;
     color: var(--color-text);
     margin-bottom: 32px;
-
-    #hero {
-    min-height: 90vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 40px 24px;
-    background-color: var(--color-bg-alt);
-    background-image: radial-gradient(circle, rgba(27, 42, 74, 0.08) 1px, transparent 1px);
-    background-size: 24px 24px;
-    position: relative;
-    overflow: hidden;
-}
- 
 }
 
 .btn {
@@ -134,6 +124,43 @@ header {
     background-color: var(--color-accent);
     transform: translateY(-2px);
 }
+
+.cursor {
+    animation: blink 0.8s infinite;
+    color: var(--color-accent);
+    font-weight: 300;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}
+
+.hero-badge {
+    position: absolute;
+    top: 100px;
+    right: 8%;
+    background-color: white;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    padding: 12px 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+    font-size: 13px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.hero-badge strong {
+    display: block;
+    font-family: var(--font-heading);
+    color: var(--color-primary);
+    font-size: 16px;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
 /* CONTAINER — reusable buat semua section */
 .container {
     max-width: 1100px;
@@ -224,11 +251,17 @@ header {
 .project-card {
     background-color: var(--color-bg-alt);
     border: 1px solid rgba(0, 0, 0, 0.06);
+    border-left: 3px solid transparent;
     border-radius: 12px;
     padding: 24px;
     margin-bottom: 20px;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-left-color 0.25s ease;
 }
+
+.project-card:has(.tag-uiux):hover { border-left-color: #1D4ED8; }
+.project-card:has(.tag-qa):hover { border-left-color: #B45309; }
+.project-card:has(.tag-ml):hover { border-left-color: #15803D; }
+.project-card:has(.tag-mentor):hover { border-left-color: #7E22CE; }
 
 .project-card:hover {
     transform: translateY(-4px);
@@ -250,6 +283,54 @@ header {
 .project-card p {
     font-size: 15px;
     color: var(--color-text);
+}
+
+/* PROJECT TAGS */
+.tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.tag-uiux {
+    background-color: #E0EDFF;
+    color: #1D4ED8;
+}
+.tag-uiux::before {
+    content: "🎨";
+    font-size: 12px;
+}
+
+.tag-qa {
+    background-color: #FEF3C7;
+    color: #B45309;
+}
+.tag-qa::before {
+    content: "🔍";
+    font-size: 12px;
+}
+
+.tag-ml {
+    background-color: #DCFCE7;
+    color: #15803D;
+}
+.tag-ml::before {
+    content: "🤖";
+    font-size: 12px;
+}
+
+.tag-mentor {
+    background-color: #F3E8FF;
+    color: #7E22CE;
+}
+.tag-mentor::before {
+    content: "🎓";
+    font-size: 12px;
 }
 
 /* SKILLS SECTION */
@@ -285,7 +366,9 @@ header {
     border-radius: 20px;
 }
 
-.nav-container {
+/* RESPONSIVE — MOBILE */
+@media (max-width: 768px) {
+    .nav-container {
         flex-direction: column;
         align-items: flex-start;
         gap: 10px;
@@ -297,46 +380,32 @@ header {
         gap: 10px 16px;
     }
 
-    /* HERO — upgrade: pattern background + typewriter + badge */
-#hero {
-    background-image: radial-gradient(circle, rgba(27, 42, 74, 0.08) 1px, transparent 1px);
-    background-size: 24px 24px;
-    position: relative;
-    overflow: hidden;
-}
+    #hero h1 {
+        font-size: 28px;
+    }
 
-.cursor {
-    animation: blink 0.8s infinite;
-    color: var(--color-accent);
-    font-weight: 300;
-}
+    #hero .pitch {
+        font-size: 15px;
+    }
 
-@keyframes blink {
-    0%, 50% { opacity: 1; }
-    51%, 100% { opacity: 0; }
-}
+    .hero-badge {
+        position: static;
+        margin: 0 auto 24px auto;
+        display: inline-block;
+    }
 
-.hero-badge {
-    position: absolute;
-    top: 100px;
-    right: 8%;
-    background-color: white;
-    border: 1px solid rgba(0, 0, 0, 0.08);
-    border-radius: 12px;
-    padding: 12px 18px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
-    font-size: 13px;
-    animation: float 3s ease-in-out infinite;
-}
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
 
-.hero-badge strong {
-    display: block;
-    font-family: var(--font-heading);
-    color: var(--color-primary);
-    font-size: 16px;
-}
+    .container {
+        padding: 60px 20px;
+    }
 
-@keyframes float {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-10px); }
+    .contact-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
 }
