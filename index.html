@@ -27,8 +27,14 @@
 </header>
 
     <section id="hero">
+    <div class="hero-badge">
+        <strong>3.75</strong>
+        IPK / 4.00
+    </div>
     <h1 data-aos="fade-up">Muhammad Mufrih Munadhil</h1>
-    <p class="role" data-aos="fade-up" data-aos-delay="100">UI/UX Designer & Software Quality Assurance</p>
+    <p class="role" data-aos="fade-up" data-aos-delay="100">
+        <span id="typewriter"></span><span class="cursor">|</span>
+    </p>
     <p class="pitch" data-aos="fade-up" data-aos-delay="200">
         Mahasiswa Teknologi Rekayasa Perangkat Lunak yang merancang antarmuka 
         berbasis user-centered design dan memastikan kualitas sistem lewat 
@@ -169,9 +175,39 @@
         duration: 800,
         once: true
     });
-</script>
-</body>
-</html>
 
+    const roles = ["UI/UX Designer", "Quality Assurance", "Data Enthusiast"];
+    let roleIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+    const typewriterEl = document.getElementById('typewriter');
+
+    function typeEffect() {
+        const currentRole = roles[roleIndex];
+
+        if (isDeleting) {
+            typewriterEl.textContent = currentRole.substring(0, charIndex - 1);
+            charIndex--;
+        } else {
+            typewriterEl.textContent = currentRole.substring(0, charIndex + 1);
+            charIndex++;
+        }
+
+        let speed = isDeleting ? 50 : 100;
+
+        if (!isDeleting && charIndex === currentRole.length) {
+            speed = 1500;
+            isDeleting = true;
+        } else if (isDeleting && charIndex === 0) {
+            isDeleting = false;
+            roleIndex = (roleIndex + 1) % roles.length;
+            speed = 300;
+        }
+
+        setTimeout(typeEffect, speed);
+    }
+
+    typeEffect();
+</script>
 </body>
 </html>
