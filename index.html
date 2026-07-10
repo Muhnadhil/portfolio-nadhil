@@ -43,17 +43,39 @@
     <a href="#projects" class="btn" data-aos="fade-up" data-aos-delay="300">Lihat Project Saya</a>
 </section>
 
-    <section id="about">
+  <section id="about">
     <div class="container">
         <h2 data-aos="fade-up">Tentang Saya</h2>
-        <p data-aos="fade-up">
-            Mahasiswa aktif Politeknik Negeri Lampung, Program Studi Teknologi 
-            Rekayasa Perangkat Lunak (IPK 3.75/4.00), dengan pengalaman di bidang 
-            UI/UX Design dan Software Testing. Pengalaman diperoleh melalui 
-            kompetisi tingkat nasional, program magang industri, dan kegiatan 
-            mentoring. Terbiasa merancang antarmuka pengguna serta menyusun dan 
-            mengeksekusi test case dalam pengujian sistem.
-        </p>
+        
+        <div class="about-grid">
+            <p class="about-text" data-aos="fade-up">
+                Mahasiswa aktif Politeknik Negeri Lampung, Program Studi Teknologi 
+                Rekayasa Perangkat Lunak (IPK 3.75/4.00), dengan pengalaman di bidang 
+                UI/UX Design dan Software Testing. Pengalaman diperoleh melalui 
+                kompetisi tingkat nasional, program magang industri, dan kegiatan 
+                mentoring. Terbiasa merancang antarmuka pengguna serta menyusun dan 
+                mengeksekusi test case dalam pengujian sistem.
+            </p>
+
+            <div class="about-stats" data-aos="fade-up" data-aos-delay="100">
+                <div class="stat-card">
+                    <strong>3.75</strong>
+                    <span>IPK / 4.00</span>
+                </div>
+                <div class="stat-card">
+                    <strong>#2</strong>
+                    <span>Nasional UI/UX 2024</span>
+                </div>
+                <div class="stat-card">
+                    <strong>6+</strong>
+                    <span>Project Selesai</span>
+                </div>
+                <div class="stat-card">
+                    <strong>1</strong>
+                    <span>Publikasi Jurnal</span>
+                </div>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -61,100 +83,139 @@
     <div class="container">
         <h2 data-aos="fade-up">Pengalaman</h2>
         
-        <article data-aos="fade-up">
-            <h3>UI/UX Designer Intern</h3>
-            <p class="meta">PT PP (Persero) Tbk — 2026</p>
-            <ul>
-                <li>Merancang antarmuka PPLAN melalui wireframe, mockup, dan prototype dengan pendekatan user-centered design.</li>
-                <li>Mengembangkan user flow dan design system untuk konsistensi antarmuka.</li>
-            </ul>
-        </article>
+        <div class="timeline">
+            <div class="timeline-item" data-aos="fade-up">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="tag tag-uiux">UI/UX</span>
+                    <h3>UI/UX Designer Intern</h3>
+                    <p class="meta">PT PP (Persero) Tbk — 2026</p>
+                    <ul>
+                        <li>Merancang antarmuka PPLAN melalui wireframe, mockup, dan prototype dengan pendekatan user-centered design.</li>
+                        <li>Mengembangkan user flow dan design system untuk konsistensi antarmuka.</li>
+                    </ul>
+                </div>
+            </div>
 
-        <article data-aos="fade-up" data-aos-delay="100">
-            <h3>Quality Assurance</h3>
-            <p class="meta">PT PP (Persero) Tbk — 2026</p>
-            <ul>
-                <li>Melakukan UAT pada sistem SAIN dengan menyusun skenario uji dan mengeksekusi test case secara sistematis.</li>
-                <li>Memvalidasi kesesuaian fitur terhadap kebutuhan pengguna dan melaporkan temuan.</li>
-            </ul>
-        </article>
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="tag tag-qa">QA</span>
+                    <h3>Quality Assurance</h3>
+                    <p class="meta">PT PP (Persero) Tbk — 2026</p>
+                    <ul>
+                        <li>Melakukan UAT pada sistem SAIN dengan menyusun skenario uji dan mengeksekusi test case secara sistematis.</li>
+                        <li>Memvalidasi kesesuaian fitur terhadap kebutuhan pengguna dan melaporkan temuan.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
     </div>
 </section>
 
-   <section id="projects">
+  <section id="projects">
     <div class="container">
         <h2 data-aos="fade-up">Project</h2>
 
-        <article class="project-card" data-aos="fade-up">
-            <span class="tag tag-uiux">UI/UX</span>
-            <h3>PPLAN — Sistem Monitoring Proyek</h3>
-            <p class="meta">PT PP (Persero) Tbk · 2026</p>
-            <p>Merancang antarmuka sistem monitoring proyek melalui wireframe, mockup, dan prototype dengan pendekatan user-centered design.</p>
-        </article>
+        <div class="projects-grid">
+            <article class="project-card" data-aos="fade-up" onclick="openModal('pplan')">
+                <span class="tag tag-uiux">UI/UX</span>
+                <h3>PPLAN — Sistem Monitoring Proyek</h3>
+                <p class="meta">PT PP (Persero) Tbk · 2026</p>
+                <p>Merancang antarmuka sistem monitoring proyek melalui wireframe, mockup, dan prototype dengan pendekatan user-centered design.</p>
+            </article>
 
-        <article class="project-card" data-aos="fade-up" data-aos-delay="50">
-            <span class="tag tag-qa">QA</span>
-            <h3>UAT Sistem SAIN</h3>
-            <p class="meta">PT PP (Persero) Tbk · 2026</p>
-            <p>Menyusun dan mengeksekusi test case untuk pengujian sistem audit internal, memvalidasi kesesuaian fitur terhadap kebutuhan pengguna.</p>
-        </article>
+            <article class="project-card" data-aos="fade-up" data-aos-delay="50" onclick="openModal('sain')">
+                <span class="tag tag-qa">QA</span>
+                <h3>UAT Sistem SAIN</h3>
+                <p class="meta">PT PP (Persero) Tbk · 2026</p>
+                <p>Menyusun dan mengeksekusi test case untuk pengujian sistem audit internal, memvalidasi kesesuaian fitur terhadap kebutuhan pengguna.</p>
+            </article>
 
-        <article class="project-card" data-aos="fade-up" data-aos-delay="100">
-            <span class="tag tag-ml">Machine Learning</span>
-            <h3>Prediksi Emosi Musik — Random Forest</h3>
-            <p class="meta">Riset Independen · 2025</p>
-            <p>Mengembangkan model machine learning untuk memprediksi emosi musik dari fitur audio Spotify, hingga dipublikasikan dalam jurnal.</p>
-        </article>
+            <article class="project-card" data-aos="fade-up" data-aos-delay="100" onclick="openModal('ml')">
+                <span class="tag tag-ml">Machine Learning</span>
+                <h3>Prediksi Emosi Musik — Random Forest</h3>
+                <p class="meta">Riset Independen · 2025</p>
+                <p>Mengembangkan model machine learning untuk memprediksi emosi musik dari fitur audio Spotify, hingga dipublikasikan dalam jurnal.</p>
+            </article>
 
-        <article class="project-card" data-aos="fade-up">
-            <span class="tag tag-uiux">UI/UX</span>
-            <h3>Juara 2 — Kompetisi Nasional UI/UX Mobile App</h3>
-            <p class="meta">Politeknik Negeri Semarang · 2024</p>
-            <p>Merancang konsep aplikasi mobile yang dinilai dari kreativitas dan ketelitian di ajang kompetisi tingkat nasional.</p>
-        </article>
+            <article class="project-card" data-aos="fade-up" onclick="openModal('kompetisi')">
+                <span class="tag tag-uiux">UI/UX</span>
+                <h3>Juara 2 — Kompetisi Nasional UI/UX Mobile App</h3>
+                <p class="meta">Politeknik Negeri Semarang · 2024</p>
+                <p>Merancang konsep aplikasi mobile yang dinilai dari kreativitas dan ketelitian di ajang kompetisi tingkat nasional.</p>
+            </article>
 
-        <article class="project-card" data-aos="fade-up" data-aos-delay="50">
-            <span class="tag tag-uiux">UI/UX</span>
-            <h3>Solusitani — Aplikasi Green Economy</h3>
-            <p class="meta">2026</p>
-            <p>Terlibat dalam pengembangan konsep UI/UX aplikasi deteksi penyakit tanaman berbasis AI secara kolaboratif.</p>
-        </article>
+            <article class="project-card" data-aos="fade-up" data-aos-delay="50" onclick="openModal('solusitani')">
+                <span class="tag tag-uiux">UI/UX</span>
+                <h3>Solusitani — Aplikasi Green Economy</h3>
+                <p class="meta">2026</p>
+                <p>Terlibat dalam pengembangan konsep UI/UX aplikasi deteksi penyakit tanaman berbasis AI secara kolaboratif.</p>
+            </article>
 
-        <article class="project-card" data-aos="fade-up" data-aos-delay="100">
-            <span class="tag tag-mentor">Mentoring</span>
-            <h3>UI/UX Mentor — Bootcamp UI/UX</h3>
-            <p class="meta">ASTECH · 2025</p>
-            <p>Membimbing peserta memahami dasar UI/UX dan menyelesaikan studi kasus nyata.</p>
-        </article>
+            <article class="project-card" data-aos="fade-up" data-aos-delay="100" onclick="openModal('mentor')">
+                <span class="tag tag-mentor">Mentoring</span>
+                <h3>UI/UX Mentor — Bootcamp UI/UX</h3>
+                <p class="meta">ASTECH · 2025</p>
+                <p>Membimbing peserta memahami dasar UI/UX dan menyelesaikan studi kasus nyata.</p>
+            </article>
+        </div>
     </div>
 </section>
 
-  <section id="skills">
+ <section id="skills">
     <div class="container">
         <h2 data-aos="fade-up">Keterampilan</h2>
 
-        <div class="skills-grid">
-            <div class="skill-group" data-aos="fade-up">
-                <h3>Tools & Teknis</h3>
-                <ul class="skill-list">
-                    <li>Figma</li>
-                    <li>Python</li>
-                    <li>Google Colab</li>
-                    <li>Microsoft Office</li>
-                    <li>Google Workspace</li>
-                    <li>Notion</li>
-                </ul>
+        <p class="skills-category" data-aos="fade-up">TOOLS & TEKNIS</p>
+        <div class="skills-icon-grid" data-aos="fade-up">
+            <div class="skill-icon-card">
+                <div class="skill-icon">🎨</div>
+                <p>Figma</p>
             </div>
+            <div class="skill-icon-card">
+                <div class="skill-icon">🐍</div>
+                <p>Python</p>
+            </div>
+            <div class="skill-icon-card">
+                <div class="skill-icon">📊</div>
+                <p>Google Colab</p>
+            </div>
+            <div class="skill-icon-card">
+                <div class="skill-icon">📝</div>
+                <p>Microsoft Office</p>
+            </div>
+            <div class="skill-icon-card">
+                <div class="skill-icon">📁</div>
+                <p>Google Workspace</p>
+            </div>
+            <div class="skill-icon-card">
+                <div class="skill-icon">🗒️</div>
+                <p>Notion</p>
+            </div>
+        </div>
 
-            <div class="skill-group" data-aos="fade-up" data-aos-delay="100">
-                <h3>Interpersonal</h3>
-                <ul class="skill-list">
-                    <li>Problem Solving</li>
-                    <li>Kerja Sama Tim</li>
-                    <li>Manajemen Waktu</li>
-                    <li>Berpikir Kritis</li>
-                    <li>Adaptif</li>
-                </ul>
+        <p class="skills-category" data-aos="fade-up">INTERPERSONAL</p>
+        <div class="skills-icon-grid" data-aos="fade-up">
+            <div class="skill-icon-card">
+                <div class="skill-icon">🧩</div>
+                <p>Problem Solving</p>
+            </div>
+            <div class="skill-icon-card">
+                <div class="skill-icon">🤝</div>
+                <p>Kerja Sama Tim</p>
+            </div>
+            <div class="skill-icon-card">
+                <div class="skill-icon">⏱️</div>
+                <p>Manajemen Waktu</p>
+            </div>
+            <div class="skill-icon-card">
+                <div class="skill-icon">🧠</div>
+                <p>Berpikir Kritis</p>
+            </div>
+            <div class="skill-icon-card">
+                <div class="skill-icon">🔄</div>
+                <p>Adaptif</p>
             </div>
         </div>
     </div>
@@ -174,6 +235,17 @@
         <p class="copyright">© 2026 Muhammad Mufrih Munadhil</p>
     </div>
 </footer>
+
+<div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box">
+        <button class="modal-close" id="modalClose">&times;</button>
+        <span class="tag" id="modalTag"></span>
+        <h3 id="modalTitle"></h3>
+        <p class="meta" id="modalMeta"></p>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-stack" id="modalStack"></div>
+    </div>
+</div>
 
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script>
@@ -214,6 +286,87 @@
     }
 
     typeEffect();
+
+    const projectData = {
+        pplan: {
+            tag: "UI/UX", tagClass: "tag-uiux",
+            title: "PPLAN — Sistem Monitoring Proyek",
+            meta: "PT PP (Persero) Tbk · 2026",
+            desc: "Merancang antarmuka sistem monitoring proyek PPLAN dari nol, dimulai dari riset kebutuhan pengguna, penyusunan wireframe, hingga high-fidelity mockup dan prototype interaktif di Figma. Fokus utama adalah membangun design system yang konsisten agar tim pengembang bisa mengimplementasikan antarmuka dengan cepat dan seragam.",
+            stack: ["Figma", "Wireframing", "Design System", "Prototyping"]
+        },
+        sain: {
+            tag: "QA", tagClass: "tag-qa",
+            title: "UAT Sistem SAIN",
+            meta: "PT PP (Persero) Tbk · 2026",
+            desc: "Menyusun skenario uji (test case) untuk berbagai modul sistem audit internal SAIN — meliputi Audit Plans, Annual Audit Plans, Data Master, Assignment Plans, Implementation Assignments, hingga Monitoring & Follow-Up. Mengeksekusi pengujian secara sistematis dan melaporkan temuan ketidaksesuaian untuk ditindaklanjuti tim pengembang.",
+            stack: ["UAT", "Test Case Design", "Bug Reporting", "Sistem Audit"]
+        },
+        ml: {
+            tag: "Machine Learning", tagClass: "tag-ml",
+            title: "Prediksi Emosi Musik — Random Forest",
+            meta: "Riset Independen · 2025",
+            desc: "Mengembangkan model machine learning berbasis algoritma Random Forest untuk memprediksi emosi yang terkandung dalam sebuah lagu, menggunakan fitur-fitur audio yang diekstrak dari Spotify API (seperti valence, energy, tempo, dan danceability). Hasil riset ini berhasil dipublikasikan dalam bentuk jurnal ilmiah.",
+            stack: ["Python", "Scikit-learn", "Random Forest", "Spotify API"]
+        },
+        kompetisi: {
+            tag: "UI/UX", tagClass: "tag-uiux",
+            title: "Juara 2 — Kompetisi Nasional UI/UX Mobile App",
+            meta: "Politeknik Negeri Semarang · 2024",
+            desc: "Meraih peringkat 2 tingkat nasional dalam kompetisi desain produk inovasi UI/UX Mobile App. Merancang konsep aplikasi mobile secara end-to-end, dinilai dari sisi kreativitas konsep, ketelitian eksekusi desain, hingga kemampuan presentasi di hadapan dewan juri.",
+            stack: ["Figma", "UI Design", "Design Thinking", "Presentasi"]
+        },
+        solusitani: {
+            tag: "UI/UX", tagClass: "tag-uiux",
+            title: "Solusitani — Aplikasi Green Economy",
+            meta: "2026",
+            desc: "Terlibat dalam pengembangan konsep antarmuka untuk aplikasi deteksi penyakit tanaman berbasis kecerdasan buatan (AI), sebagai bagian dari inisiatif green economy. Bekerja secara kolaboratif dengan tim untuk merancang alur pengguna yang intuitif bagi petani dalam mendeteksi dan menangani penyakit tanaman.",
+            stack: ["Figma", "UI/UX Design", "Kolaborasi Tim"]
+        },
+        mentor: {
+            tag: "Mentoring", tagClass: "tag-mentor",
+            title: "UI/UX Mentor — Bootcamp UI/UX",
+            meta: "ASTECH · 2025",
+            desc: "Membimbing peserta bootcamp dalam memahami dasar-dasar UI/UX design, mulai dari prinsip desain, riset pengguna, hingga penyelesaian studi kasus nyata. Melatih kemampuan komunikasi dan problem solving peserta melalui sesi mentoring dan review hasil kerja secara berkala.",
+            stack: ["Mentoring", "UI/UX Fundamentals", "Public Speaking"]
+        }
+    };
+
+    function openModal(id) {
+        const data = projectData[id];
+        const tagEl = document.getElementById('modalTag');
+
+        tagEl.textContent = data.tag;
+        tagEl.className = 'tag ' + data.tagClass;
+        document.getElementById('modalTitle').textContent = data.title;
+        document.getElementById('modalMeta').textContent = data.meta;
+        document.getElementById('modalDesc').textContent = data.desc;
+
+        const stackEl = document.getElementById('modalStack');
+        stackEl.innerHTML = '';
+        data.stack.forEach(item => {
+            const span = document.createElement('span');
+            span.className = 'stack-item';
+            span.textContent = item;
+            stackEl.appendChild(span);
+        });
+
+        document.getElementById('modalOverlay').classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+        document.getElementById('modalOverlay').classList.remove('active');
+        document.body.style.overflow = 'auto';
+    }
+
+    document.getElementById('modalClose').addEventListener('click', closeModal);
+    document.getElementById('modalOverlay').addEventListener('click', function(e) {
+        if (e.target === this) closeModal();
+    });
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') closeModal();
+    });
 </script>
 </body>
 </html>
